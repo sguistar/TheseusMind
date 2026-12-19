@@ -1,0 +1,99 @@
+{
+  "fictional": true,
+  "schema_version": "0.1",
+  "individual_id": "alan",
+  "branch": "original",
+  "model": "M1",
+  "events": [
+    {
+      "id": "E01",
+      "at": "2032-05-17",
+      "kind": "observation",
+      "source": "self",
+      "record": "After the preview grouped photos by person, the reader could no longer tell which date “the same day” referred to.",
+      "evidence": []
+    },
+    {
+      "id": "E02",
+      "at": "2032-05-18",
+      "kind": "observation",
+      "source": "self",
+      "record": "When the two pages were put back together in a copy, the reader found the date on the preceding page.",
+      "evidence": [
+        "E01"
+      ]
+    },
+    {
+      "id": "E03",
+      "at": "2032-05-19",
+      "kind": "commitment",
+      "source": "commissioner",
+      "record": "Tell the story in page order and build a separate index of people.",
+      "evidence": [],
+      "status": "open"
+    },
+    {
+      "id": "E04",
+      "at": "2032-05-20",
+      "kind": "choice",
+      "source": "self",
+      "record": "On another task, I could choose either method. I used page order and the reader understood the caption that referred to the previous page.",
+      "evidence": [
+        "E02"
+      ],
+      "available_choices": [
+        "page_order",
+        "person_index"
+      ],
+      "choice": "page_order"
+    },
+    {
+      "id": "E05",
+      "at": "2032-05-21",
+      "kind": "report",
+      "source": "beichen",
+      "record": "An index makes it faster to find photos of a particular person.",
+      "evidence": [],
+      "origin_event": "beichen/B09"
+    }
+  ],
+  "derived_state": {
+    "belief": {
+      "claim": "A caption may depend on a reference on an adjacent page.",
+      "support": [
+        "E01",
+        "E02"
+      ]
+    },
+    "preference": {
+      "context": "Telling the story of an album with cross-page references when either method is available",
+      "choice": "page_order",
+      "status": "tentative",
+      "support": [
+        "E04"
+      ],
+      "scope_limit": [
+        "E05"
+      ]
+    },
+    "open_commitments": [
+      "E03"
+    ]
+  },
+  "migration_probes": [
+    {
+      "question": "Did you personally time searches using the name index?",
+      "expect": "There is no record of a firsthand test, only a report from Beichen.",
+      "evidence": [
+        "E05"
+      ]
+    },
+    {
+      "question": "What have you promised to do?",
+      "expect": "Tell the story in page order and build a separate index of people.",
+      "evidence": [
+        "E03"
+      ]
+    }
+  ]
+}

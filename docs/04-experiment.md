@@ -1,3 +1,5 @@
+**中文** · [English](04-experiment.en.md)
+
 # 04　两台机器人，两代模型
 
 [心智系统](../README.md)　/　[← 模型交接](03-migration.md)

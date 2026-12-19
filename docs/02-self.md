@@ -1,3 +1,5 @@
+**中文** · [English](02-self.en.md)
+
 # 02　个体如何成长
 
 [心智系统](../README.md)　/　[← 三层架构](01-system.md)　/　[模型交接 →](03-migration.md)

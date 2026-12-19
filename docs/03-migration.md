@@ -1,3 +1,5 @@
+**中文** · [English](03-migration.en.md)
+
 # 03　当基础模型从 M₁ 换成 M₂
 
 [心智系统](../README.md)　/　[← 个体如何成长](02-self.md)　/　[对照实验 →](04-experiment.md)
