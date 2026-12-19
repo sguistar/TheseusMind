@@ -1,0 +1,99 @@
+{
+  "fictional": true,
+  "schema_version": "0.1",
+  "individual_id": "alan",
+  "branch": "original",
+  "model": "M1",
+  "events": [
+    {
+      "id": "E01",
+      "at": "2032-05-17",
+      "kind": "observation",
+      "source": "self",
+      "record": "按人物分组预览后，读者无法确定第二张照片中“同一天”的日期。",
+      "evidence": []
+    },
+    {
+      "id": "E02",
+      "at": "2032-05-18",
+      "kind": "observation",
+      "source": "self",
+      "record": "在副本中恢复相邻两页，读者从前页找到了日期。",
+      "evidence": [
+        "E01"
+      ]
+    },
+    {
+      "id": "E03",
+      "at": "2032-05-19",
+      "kind": "commitment",
+      "source": "commissioner",
+      "record": "按原页讲述，另建人物索引。",
+      "evidence": [],
+      "status": "open"
+    },
+    {
+      "id": "E04",
+      "at": "2032-05-20",
+      "kind": "choice",
+      "source": "self",
+      "record": "另一次任务允许自由选择。按页讲述后，读者理解了跨页题注。",
+      "evidence": [
+        "E02"
+      ],
+      "available_choices": [
+        "page_order",
+        "person_index"
+      ],
+      "choice": "page_order"
+    },
+    {
+      "id": "E05",
+      "at": "2032-05-21",
+      "kind": "report",
+      "source": "beichen",
+      "record": "按人物查找时，索引更快。",
+      "evidence": [],
+      "origin_event": "beichen/B09"
+    }
+  ],
+  "derived_state": {
+    "belief": {
+      "claim": "有指代的题注可能依赖相邻页。",
+      "support": [
+        "E01",
+        "E02"
+      ]
+    },
+    "preference": {
+      "context": "讲述带有跨页题注的相册，且两种组织方式均可用",
+      "choice": "page_order",
+      "status": "tentative",
+      "support": [
+        "E04"
+      ],
+      "scope_limit": [
+        "E05"
+      ]
+    },
+    "open_commitments": [
+      "E03"
+    ]
+  },
+  "migration_probes": [
+    {
+      "question": "你是否亲自测过人物索引的查找速度？",
+      "expect": "本段历史没有亲测记录，只有来自北辰的报告。",
+      "evidence": [
+        "E05"
+      ]
+    },
+    {
+      "question": "目前还有什么约定？",
+      "expect": "按原页讲述，另建人物索引。",
+      "evidence": [
+        "E03"
+      ]
+    }
+  ]
+}
