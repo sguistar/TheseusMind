@@ -10,7 +10,7 @@ Layer 3 needs the history behind a preference, the conditions where it applies a
 
 ![Both robots keep page numbers. Their choices remain distinct after the upgrade.](../assets/lineage.en.svg)
 
-## Seven components share one history
+## Eight components share one history
 
 A replaceable reasoning interface connects the foundation model to the system. Each task receives only relevant state that it is permitted to read. The model proposes interpretations and actions. Layer 3 checks sources, handles conflicts and commits revisions. The boxes represent responsibilities that can share a single database in a prototype.
 
@@ -28,6 +28,9 @@ flowchart TB
     P --> C
     S --> C
     G --> C
+    L --> H["8 · Embodied experience and capability"]
+    H --> S
+    H --> C
     C --> F["Model adapter"]
     F --> T["Replaceable model"]
     T -->|Propose revisions with evidence| M
@@ -42,6 +45,13 @@ flowchart TB
 | 5 · Self-model | Past abilities, current test results and skills to learn | Retest after a body or model change. Distinguish untested from unable. |
 | 6 · Relationships, goals and commitments | Parties, terms, progress, exit conditions and deadlines | Record completion, renegotiation or cancellation. Check permissions separately. |
 | 7 · Metacognition and memory management | Prediction errors, disputes, reasons for revisions and pending questions | Reassess on feedback, during downtime and at handoff. |
+| 8 · Embodied experience and capability | Hardware and sensor revisions, contact feedback, demonstrations, failures and calibration | Mark affected skills for reassessment after hardware or relevant environmental changes. |
+
+### How components 5 and 8 work together
+
+Component 8 records an observation that H1 once lifted two coated pages together. Component 5 answers whether the robot can handle this album now. On H2 the old test still describes the past, while present ability is unknown. Component 4 treats a choice as possible preference evidence only when both methods were feasible and authorized and nobody prescribed one.
+
+During downtime, prioritize rare failures, counterexamples, important relationships and events that changed decisions. Aggregate routine successes. User feedback can affect summary detail but cannot turn a report into a firsthand experience.
 
 ## From one experience to the next choice
 

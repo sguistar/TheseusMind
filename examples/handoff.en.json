@@ -1,0 +1,42 @@
+{
+  "fictional": true,
+  "schema_version": "0.2",
+  "individual_id": "alan",
+  "model": "M1",
+  "events": [
+    {
+      "id": "P01",
+      "body": "H1",
+      "kind": "observation",
+      "record": "Alan expected one page. The image showed two. Cause unknown."
+    },
+    {
+      "id": "P02",
+      "body": "H1",
+      "kind": "report",
+      "record": "Beichen repeated Alan’s double lift. No independent evidence added.",
+      "sender": "beichen",
+      "origin_event": "alan/P01"
+    },
+    {
+      "id": "P03",
+      "body": "H2",
+      "kind": "body_change",
+      "record": "Gripper changed. Retain P01 and suspend the old single-page skill.",
+      "skill_status": "untested",
+      "prior_hardware": "H1"
+    },
+    {
+      "id": "P04",
+      "body": "H2",
+      "kind": "simulation",
+      "record": "One simulated substitute sheet separated successfully. Originals remain unauthorized.",
+      "skill_status": "simulation_only",
+      "preference_evidence": false
+    }
+  ],
+  "open_commitments": [
+    "album/E03"
+  ],
+  "originals_authorized": false
+}

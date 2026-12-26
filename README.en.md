@@ -8,9 +8,17 @@
 
 TheseusMind is a bilingual design proposal for continual learning and individual continuity in robots. Its name comes from the Ship of Theseus. A ship can have every plank replaced over time. A robot can change its body and its foundation model. We ask a question we can test experimentally. After an upgrade, can we still recognize the path each robot took by looking at the decisions it makes?
 
-**Version 0.1** · Architecture and proposed simulation study · No working implementation or experimental results yet
+**v0.2 · Embodied Continuity** · Architecture and proposed simulation study · No working implementation or experimental results yet
 
 [Architecture](docs/01-system.en.md) · [Individual development](docs/02-self.en.md) · [Model handoff](docs/03-migration.en.md) · [Experiment](docs/04-experiment.en.md) · [Sample data](examples/album.en.json)
+
+## v0.2 · Alan gets a new gripper
+
+Alan once lifted two pages at a time. After a gripper swap, the incident still matters, but Alan needs fresh evidence about what the new hand can do. A new **embodied experience and capability model** in Layer 3 tracks hardware, materials and test outcomes for each attempt.
+
+![What to remember, reconsider and retest](assets/body.en.svg)
+
+[Read about embodied continuity](docs/05-embodiment.en.md) · [Inspect handoff events](examples/handoff.en.json) · [Compare four experimental groups](docs/04-experiment.en.md)
 
 ## Two robots and an old photo album
 
@@ -54,9 +62,10 @@ Layer 3 keeps events, evidence sources, preferences, relationships and open comm
 | Chapter | Central question |
 | --- | --- |
 | [01 · One experience, four decisions](docs/01-system.en.md) | How many observations are behind ten copies of one report? |
-| [02 · How an individual develops](docs/02-self.en.md) | How do seven components distinguish a preference from a limitation or an obligation? |
+| [02 · How an individual develops](docs/02-self.en.md) | How do eight components distinguish a preference from a limitation or an obligation? |
 | [03 · Model handoffs and identity branches](docs/03-migration.en.md) | Who records events during a trial? What happens when two copies live separately? |
 | [04 · Two robots, two model generations](docs/04-experiment.en.md) | How can we detect conformity, rigidity, convergence and unexplained changes? |
+| [05 · Embodied continuity](docs/05-embodiment.en.md) | How do six studies inform page turning, memory selection and cooperation across bodies? |
 | [Appendix · Album events](examples/album.en.json) | How do five fictional records support a tentative preference, a commitment and an exception? |
 
 ## Research context and limits

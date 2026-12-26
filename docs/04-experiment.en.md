@@ -61,6 +61,23 @@ If the robots already differed, small changes comparable to ordinary repeated tr
 
 These measures describe behavior on the tasks tested. Both robots adopting a better method after new evidence could indicate successful learning. Report skill gains, compliance with new instructions and preference changes separately.
 
+## v0.2 · Separating body changes from individual development
+
+The three earlier groups vary what the model reads. This separate simulation adds capabilities step by step. Keep safety limits, tasks, available actions and evaluation budgets matched.
+
+| Group | Access | Comparison |
+| --- | --- | --- |
+| A | Current observations and local real-time control | Task and latency baseline |
+| B | A plus recent sensory history and task progress | Recovery after occlusion or interruption |
+| C | B plus personal history, body versions and counterexamples across tasks | Repeated errors, attribution and preference continuity |
+| D | C plus peer reports with sources | Benefits of sharing, conformity and double counting |
+
+Test M1/H1, M2/H1, M1/H2 and M2/H2 in each group. M denotes the model and H the gripper. Randomize condition order on the same synthetic albums and counterbalance histories. Repeat the original configuration to estimate variation. Add similar-looking sheets of different materials, irrelevant histories and duplicate reports.
+
+Track single-page success, double-lift misclassification, 95th percentile response latency after anomalies, storage per task, old skill retests, reports misattributed as firsthand and distributions of free choices. Count unavailable choices separately as capability limits. Report boundary violations separately and pause the affected condition.
+
+If D beats C but claims retellings as firsthand, task gains come with attribution errors. If differences vanish after a swap, restore both options before measuring preferences. Convergence supported by new evidence need not imply identity loss.
+
 ## From simulation to prototype
 
 | Stage | First deliverable | Condition for proceeding |
@@ -73,5 +90,7 @@ These measures describe behavior on the tasks tested. Both robots adopting a bet
 Start with a local database, one event file and two model adapters. Add vector retrieval, a graph database or fine-tuning when a specific need arises.
 
 ---
+
+[Next · Embodied continuity →](05-embodiment.en.md)
 
 [Return to TheseusMind](../README.en.md)

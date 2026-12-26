@@ -40,6 +40,18 @@ The model supplies reasoning. A local service in Layer 3 writes the official rec
 | Every task suddenly starts with the name index. | Check that options and evidence match. Then test whether the model’s defaults override the individual preference. |
 | A canceled request is still scheduled for execution. | Inspect the cancellation event during handoff and check external authorization. A past promise cannot restore revoked permissions. |
 
+## Separating model changes from body changes
+
+![Keep the double lift, revisit its cause and retest the new hand](../assets/body.en.svg)
+
+| Change | Keep | Recheck |
+| --- | --- | --- |
+| Model only | Observations, promises, body records | Interpretation of state, method selection and cancellations |
+| Body only | Individual history and conditional skill descriptions | Tool interface, calibration, materials and action outcomes |
+| Both | One history with separate version identifiers | Compare each change on isolated copies, then test the combination |
+
+Flag skills tied to the previous gripper as untested. Reassess in simulation and on substitute material first. Suspend skills that fail. Rolling back the model leaves H2 in place. Never reactivate H1 parameters automatically during a model rollback. See the [handoff events](../examples/handoff.en.json).
+
 ## Body replacement, recovery and copying
 
 If the old machine stops acting independently and the new body continues the same recorded history, retain the individual identifier and append a body change event. Recalibrate sensing and motion. Previous results describe the previous body.

@@ -26,6 +26,14 @@ Alan tells Beichen about the discovery. Beichen still needs a name index to find
 
 The paths can share selected observations. The learning process has no interface for modifying emergency stops, fallback control or device permissions. Response deadlines, sensor redundancy and safe states depend on the physical platform.
 
+## How much of a page turn should survive?
+
+![Five uses of memory from contact sensing through individual development](../assets/scales.en.svg)
+
+Layer 1 buffers changes around contact. The local controller handles immediate feedback such as slip. Layer 2 aligns predictions, observations and corrections, extracting clips at mismatches, turning points or reusable successes. Layer 3 selects events and their scope. The five memory types describe purposes. The three layers divide responsibility.
+
+Retrieval checks task and permissions first, then material, tool and sensor versions. A similar-looking sheet of another material can serve as a counterexample. After a recurring failure, prioritize corrections that changed the outcome and retain uncertainty. See [research and decisions](05-embodiment.en.md).
+
 ## Keep four decisions separate
 
 | Decision | Question | After Beichen receives Alan’s report |

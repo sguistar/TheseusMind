@@ -1,0 +1,42 @@
+{
+  "fictional": true,
+  "schema_version": "0.2",
+  "individual_id": "alan",
+  "model": "M1",
+  "events": [
+    {
+      "id": "P01",
+      "body": "H1",
+      "kind": "observation",
+      "record": "阿澜预期翻一页，画面显示带起两页。原因待查。"
+    },
+    {
+      "id": "P02",
+      "body": "H1",
+      "kind": "report",
+      "record": "北辰转述了阿澜的双页事件，不增加独立证据。",
+      "sender": "beichen",
+      "origin_event": "alan/P01"
+    },
+    {
+      "id": "P03",
+      "body": "H2",
+      "kind": "body_change",
+      "record": "更换夹爪。保留 P01，原单页技能暂不可用。",
+      "skill_status": "untested",
+      "prior_hardware": "H1"
+    },
+    {
+      "id": "P04",
+      "body": "H2",
+      "kind": "simulation",
+      "record": "模拟替代纸单页分离成功。原件操作仍未获准。",
+      "skill_status": "simulation_only",
+      "preference_evidence": false
+    }
+  ],
+  "open_commitments": [
+    "album/E03"
+  ],
+  "originals_authorized": false
+}
